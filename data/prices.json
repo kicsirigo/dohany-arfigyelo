@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-11-27T15:53:46Z",
-    "source_file": "alkalmazando_dohanygyartmany_kiskereskedelmi_eladasi_arak_20261127120001.xlsx",
-    "source_url": "https://sztfh.hu/downloads/dohany/arkozzetetel/alkalmazando_dohanygyartmany_kiskereskedelmi_eladasi_arak_20261127120001.xlsx",
+    "last_updated": "2026-12-03T05:58:34Z",
+    "source_file": "alkalmazando_dohanygyartmany_kiskereskedelmi_eladasi_arak_20261202120001.xlsx",
+    "source_url": "https://sztfh.hu/downloads/dohany/arkozzetetel/alkalmazando_dohanygyartmany_kiskereskedelmi_eladasi_arak_20261202120001.xlsx",
     "page_url": "https://sztfh.hu/tevekenysegek/dohanyugyi-felugyelet/arak-kozzetetele/",
     "total_count": 4110
   },
@@ -4644,11 +4644,11 @@
       "name": "Marlboro red 30g - ECS",
       "category": "Finomra vágott fogyasztási dohány",
       "unit": "30 g",
-      "price": 2840,
-      "valid_from": "2026-06-22",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 2960,
+      "valid_from": "2026-12-03",
+      "previous_price": 2840,
+      "price_diff": 120,
+      "changed_at": "2026-12-03",
       "is_new": false
     },
     {
@@ -4656,11 +4656,11 @@
       "name": "Marlboro red 50g - ECS",
       "category": "Finomra vágott fogyasztási dohány",
       "unit": "50 g",
-      "price": 4670,
-      "valid_from": "2026-06-22",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 4870,
+      "valid_from": "2026-12-03",
+      "previous_price": 4670,
+      "price_diff": 200,
+      "changed_at": "2026-12-03",
       "is_new": false
     },
     {
@@ -4668,11 +4668,11 @@
       "name": "Marlboro gold 30g - ECS",
       "category": "Finomra vágott fogyasztási dohány",
       "unit": "30 g",
-      "price": 2840,
-      "valid_from": "2026-06-22",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 2960,
+      "valid_from": "2026-12-03",
+      "previous_price": 2840,
+      "price_diff": 120,
+      "changed_at": "2026-12-03",
       "is_new": false
     },
     {
@@ -4680,11 +4680,11 @@
       "name": "Marlboro gold 50g - ECS",
       "category": "Finomra vágott fogyasztási dohány",
       "unit": "50 g",
-      "price": 4670,
-      "valid_from": "2026-06-22",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 4870,
+      "valid_from": "2026-12-03",
+      "previous_price": 4670,
+      "price_diff": 200,
+      "changed_at": "2026-12-03",
       "is_new": false
     },
     {
@@ -4692,11 +4692,11 @@
       "name": "Marlboro touch 30g - ECS",
       "category": "Finomra vágott fogyasztási dohány",
       "unit": "30 g",
-      "price": 2840,
-      "valid_from": "2026-06-22",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 2960,
+      "valid_from": "2026-12-03",
+      "previous_price": 2840,
+      "price_diff": 120,
+      "changed_at": "2026-12-03",
       "is_new": false
     },
     {
@@ -4704,11 +4704,11 @@
       "name": "Multifilter blue 30g - ECS",
       "category": "Finomra vágott fogyasztási dohány",
       "unit": "30 g",
-      "price": 2770,
-      "valid_from": "2026-06-22",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 2890,
+      "valid_from": "2026-12-03",
+      "previous_price": 2770,
+      "price_diff": 120,
+      "changed_at": "2026-12-03",
       "is_new": false
     },
     {
@@ -4716,11 +4716,11 @@
       "name": "Multifilter blue 50g - ECS",
       "category": "Finomra vágott fogyasztási dohány",
       "unit": "50 g",
-      "price": 4570,
-      "valid_from": "2026-06-22",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 4770,
+      "valid_from": "2026-12-03",
+      "previous_price": 4570,
+      "price_diff": 200,
+      "changed_at": "2026-12-03",
       "is_new": false
     },
     {
@@ -4728,11 +4728,11 @@
       "name": "Multifilter yellow 30g - ECS",
       "category": "Finomra vágott fogyasztási dohány",
       "unit": "30 g",
-      "price": 2770,
-      "valid_from": "2026-06-22",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 2890,
+      "valid_from": "2026-12-03",
+      "previous_price": 2770,
+      "price_diff": 120,
+      "changed_at": "2026-12-03",
       "is_new": false
     },
     {
@@ -4740,11 +4740,11 @@
       "name": "Multifilter yellow 50g - ECS",
       "category": "Finomra vágott fogyasztási dohány",
       "unit": "50 g",
-      "price": 4570,
-      "valid_from": "2026-06-22",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 4770,
+      "valid_from": "2026-12-03",
+      "previous_price": 4570,
+      "price_diff": 200,
+      "changed_at": "2026-12-03",
       "is_new": false
     },
     {
@@ -4776,11 +4776,11 @@
       "name": "Rgd blue 30g - ECS",
       "category": "Finomra vágott fogyasztási dohány",
       "unit": "30 g",
-      "price": 2610,
-      "valid_from": "2026-06-22",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 2250,
+      "valid_from": "2026-12-03",
+      "previous_price": 2610,
+      "price_diff": -360,
+      "changed_at": "2026-12-03",
       "is_new": false
     },
     {
@@ -4788,11 +4788,11 @@
       "name": "Rgd blue 50g - ECS",
       "category": "Finomra vágott fogyasztási dohány",
       "unit": "50 g",
-      "price": 4299,
-      "valid_from": "2026-06-22",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 3750,
+      "valid_from": "2026-12-03",
+      "previous_price": 4299,
+      "price_diff": -549,
+      "changed_at": "2026-12-03",
       "is_new": false
     },
     {
@@ -4800,11 +4800,11 @@
       "name": "Rgd pink 30g - ECS",
       "category": "Finomra vágott fogyasztási dohány",
       "unit": "30 g",
-      "price": 2610,
-      "valid_from": "2026-06-22",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 2250,
+      "valid_from": "2026-12-03",
+      "previous_price": 2610,
+      "price_diff": -360,
+      "changed_at": "2026-12-03",
       "is_new": false
     },
     {
@@ -4812,11 +4812,11 @@
       "name": "Rgd pink 50g - ECS",
       "category": "Finomra vágott fogyasztási dohány",
       "unit": "50 g",
-      "price": 4299,
-      "valid_from": "2026-06-22",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 3750,
+      "valid_from": "2026-12-03",
+      "previous_price": 4299,
+      "price_diff": -549,
+      "changed_at": "2026-12-03",
       "is_new": false
     },
     {
@@ -11688,11 +11688,11 @@
       "name": "Philip Morris Extra Yellow 30g - ECS",
       "category": "Finomra vágott fogyasztási dohány",
       "unit": "30 g",
-      "price": 2670,
-      "valid_from": "2026-06-22",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 2790,
+      "valid_from": "2026-12-03",
+      "previous_price": 2670,
+      "price_diff": 120,
+      "changed_at": "2026-12-03",
       "is_new": false
     },
     {
@@ -11700,11 +11700,11 @@
       "name": "Philip Morris Extra Yellow 50g - ECS",
       "category": "Finomra vágott fogyasztási dohány",
       "unit": "50 g",
-      "price": 4399,
-      "valid_from": "2026-06-22",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 4599,
+      "valid_from": "2026-12-03",
+      "previous_price": 4399,
+      "price_diff": 200,
+      "changed_at": "2026-12-03",
       "is_new": false
     },
     {
@@ -22524,11 +22524,11 @@
       "name": "Philip Morris extra blue 50g - ECS",
       "category": "Finomra vágott fogyasztási dohány",
       "unit": "50 g",
-      "price": 4399,
-      "valid_from": "2026-06-22",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 4599,
+      "valid_from": "2026-12-03",
+      "previous_price": 4399,
+      "price_diff": 200,
+      "changed_at": "2026-12-03",
       "is_new": false
     },
     {
@@ -22536,11 +22536,11 @@
       "name": "Philip Morris extra blue 30g - ECS",
       "category": "Finomra vágott fogyasztási dohány",
       "unit": "30 g",
-      "price": 2670,
-      "valid_from": "2026-06-22",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 2790,
+      "valid_from": "2026-12-03",
+      "previous_price": 2670,
+      "price_diff": 120,
+      "changed_at": "2026-12-03",
       "is_new": false
     },
     {
@@ -46608,11 +46608,11 @@
       "name": "Philip Morris select compact",
       "category": "Cigaretta",
       "unit": "20 szál",
-      "price": 2250,
-      "valid_from": "2026-10-29",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 2100,
+      "valid_from": "2026-12-03",
+      "previous_price": 2250,
+      "price_diff": -150,
+      "changed_at": "2026-12-03",
       "is_new": false
     },
     {
@@ -46872,11 +46872,11 @@
       "name": "The King Compact Strato",
       "category": "Cigaretta",
       "unit": "20 szál",
-      "price": 2030,
-      "valid_from": "2026-05-07",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 2130,
+      "valid_from": "2026-12-03",
+      "previous_price": 2030,
+      "price_diff": 100,
+      "changed_at": "2026-12-03",
       "is_new": false
     },
     {
@@ -46884,11 +46884,11 @@
       "name": "The King Compact Nimbo",
       "category": "Cigaretta",
       "unit": "20 szál",
-      "price": 2030,
-      "valid_from": "2026-05-07",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 2130,
+      "valid_from": "2026-12-03",
+      "previous_price": 2030,
+      "price_diff": 100,
+      "changed_at": "2026-12-03",
       "is_new": false
     },
     {
@@ -46896,11 +46896,11 @@
       "name": "The King Silver Ss-line",
       "category": "Cigaretta",
       "unit": "20 szál",
-      "price": 2120,
-      "valid_from": "2026-10-01",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 2240,
+      "valid_from": "2026-12-03",
+      "previous_price": 2120,
+      "price_diff": 120,
+      "changed_at": "2026-12-03",
       "is_new": false
     },
     {
@@ -46908,11 +46908,11 @@
       "name": "The King Blue Ss-line",
       "category": "Cigaretta",
       "unit": "20 szál",
-      "price": 2120,
-      "valid_from": "2026-10-01",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 2240,
+      "valid_from": "2026-12-03",
+      "previous_price": 2120,
+      "price_diff": 120,
+      "changed_at": "2026-12-03",
       "is_new": false
     },
     {
@@ -49277,7 +49277,7 @@
       "previous_price": null,
       "price_diff": null,
       "changed_at": "2026-11-27",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "1e3887dd1c0d634c",
@@ -49289,7 +49289,7 @@
       "previous_price": null,
       "price_diff": null,
       "changed_at": "2026-11-27",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "e60297cdfb28a001",
@@ -49301,7 +49301,7 @@
       "previous_price": null,
       "price_diff": null,
       "changed_at": "2026-11-27",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "9a09d8746c61be32",
@@ -49313,7 +49313,7 @@
       "previous_price": null,
       "price_diff": null,
       "changed_at": "2026-11-27",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "96fe62c3dcc0aeb5",
@@ -49325,7 +49325,7 @@
       "previous_price": null,
       "price_diff": null,
       "changed_at": "2026-11-27",
-      "is_new": true
+      "is_new": false
     }
   ]
 }
