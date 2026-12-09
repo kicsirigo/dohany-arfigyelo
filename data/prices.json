@@ -1,10 +1,10 @@
 {
   "meta": {
-    "last_updated": "2026-12-05T14:57:17Z",
-    "source_file": "alkalmazando_dohanygyartmany_kiskereskedelmi_eladasi_arak_20261204120001.xlsx",
-    "source_url": "https://sztfh.hu/downloads/dohany/arkozzetetel/alkalmazando_dohanygyartmany_kiskereskedelmi_eladasi_arak_20261204120001.xlsx",
+    "last_updated": "2026-12-09T19:46:06Z",
+    "source_file": "alkalmazando_dohanygyartmany_kiskereskedelmi_eladasi_arak_20261209120002.xlsx",
+    "source_url": "https://sztfh.hu/downloads/dohany/arkozzetetel/alkalmazando_dohanygyartmany_kiskereskedelmi_eladasi_arak_20261209120002.xlsx",
     "page_url": "https://sztfh.hu/tevekenysegek/dohanyugyi-felugyelet/arak-kozzetetele/",
-    "total_count": 4112
+    "total_count": 4113
   },
   "items": [
     {
@@ -22680,11 +22680,11 @@
       "name": "Joya De Nic. Antano CT Toro",
       "category": "Szivar",
       "unit": "1 szál",
-      "price": 4300,
-      "valid_from": "2024-04-29",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 4900,
+      "valid_from": "2026-12-10",
+      "previous_price": 4300,
+      "price_diff": 600,
+      "changed_at": "2026-12-09",
       "is_new": false
     },
     {
@@ -28320,11 +28320,11 @@
       "name": "Joya De Nic. Black Toro",
       "category": "Szivar",
       "unit": "1 szál",
-      "price": 3600,
-      "valid_from": "2026-02-23",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 4100,
+      "valid_from": "2026-12-10",
+      "previous_price": 3600,
+      "price_diff": 500,
+      "changed_at": "2026-12-09",
       "is_new": false
     },
     {
@@ -33024,11 +33024,11 @@
       "name": "Joya De Nic. Clasico Torpedo",
       "category": "Szivar",
       "unit": "1 szál",
-      "price": 3300,
-      "valid_from": "2023-10-30",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 3800,
+      "valid_from": "2026-12-10",
+      "previous_price": 3300,
+      "price_diff": 500,
+      "changed_at": "2026-12-09",
       "is_new": false
     },
     {
@@ -35964,11 +35964,11 @@
       "name": "LFD Daiquiri Maduro Tin 10",
       "category": "Szivar",
       "unit": "10 szál",
-      "price": 5700,
-      "valid_from": "2025-11-06",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 6400,
+      "valid_from": "2026-12-10",
+      "previous_price": 5700,
+      "price_diff": 700,
+      "changed_at": "2026-12-09",
       "is_new": false
     },
     {
@@ -35976,11 +35976,11 @@
       "name": "LFD Daiquiri Natural Tin 10",
       "category": "Szivar",
       "unit": "10 szál",
-      "price": 5700,
-      "valid_from": "2025-11-06",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 6400,
+      "valid_from": "2026-12-10",
+      "previous_price": 5700,
+      "price_diff": 700,
+      "changed_at": "2026-12-09",
       "is_new": false
     },
     {
@@ -36024,11 +36024,11 @@
       "name": "LFD Double Ligero DL Digger Natural",
       "category": "Szivar",
       "unit": "1 szál",
-      "price": 5200,
-      "valid_from": "2024-04-08",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 5900,
+      "valid_from": "2026-12-10",
+      "previous_price": 5200,
+      "price_diff": 700,
+      "changed_at": "2026-12-09",
       "is_new": false
     },
     {
@@ -36108,11 +36108,11 @@
       "name": "LFD Reserva Especial El Jocko Natural",
       "category": "Szivar",
       "unit": "1 szál",
-      "price": 3300,
-      "valid_from": "2024-04-08",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 3800,
+      "valid_from": "2026-12-10",
+      "previous_price": 3300,
+      "price_diff": 500,
+      "changed_at": "2026-12-09",
       "is_new": false
     },
     {
@@ -46596,11 +46596,11 @@
       "name": "Philip Morris select",
       "category": "Cigaretta",
       "unit": "20 szál",
-      "price": 2350,
-      "valid_from": "2026-10-29",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 2299,
+      "valid_from": "2026-12-10",
+      "previous_price": 2350,
+      "price_diff": -51,
+      "changed_at": "2026-12-09",
       "is_new": false
     },
     {
@@ -49244,6 +49244,18 @@
       "is_new": false
     },
     {
+      "id": "ee034b336e4bc5aa",
+      "name": "Marlboro crafted compact",
+      "category": "Cigaretta",
+      "unit": "20 szál",
+      "price": 2099,
+      "valid_from": "2026-12-10",
+      "previous_price": null,
+      "price_diff": null,
+      "changed_at": "2026-12-09",
+      "is_new": true
+    },
+    {
       "id": "3e7bdaac707a7924",
       "name": "Mark 1 filteres szivarka",
       "category": "Szivarka",
@@ -49337,7 +49349,7 @@
       "previous_price": null,
       "price_diff": null,
       "changed_at": "2026-12-05",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "6ece30327aaf646e",
@@ -49349,7 +49361,7 @@
       "previous_price": null,
       "price_diff": null,
       "changed_at": "2026-12-05",
-      "is_new": true
+      "is_new": false
     }
   ]
 }
