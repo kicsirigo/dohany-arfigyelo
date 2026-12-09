@@ -63,6 +63,40 @@ dohany-arfigyelo/
 
 ---
 
+## Helyi fejlesztés és tesztelés
+
+### 1. Python virtuális környezet és függőségek
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+### 2. Árlista kézi frissítése az SZTFH oldaláról
+
+```bash
+.venv/bin/python scripts/update_prices.py
+```
+
+### 3. Automatizált tesztek futtatása
+
+```bash
+.venv/bin/pytest -v tests/test_update_prices.py
+```
+
+### 4. Helyi webszerver indítása a frontend megtekintéséhez
+
+Mivel a frontend `fetch('./data/prices.json')` hívást használ, közvetlen `file://` megnyitás helyett helyi HTTP szerverrel indítsuk:
+
+```bash
+python3 -m http.server 8000
+```
+
+Ezután az alkalmazás elérhető a `http://localhost:8000/` címen.
+
+---
+
 ## GitHub telepítési útmutató (lépésről lépésre)
 
 ### 1. GitHub repozitórium létrehozása és kód feltöltése
