@@ -1,10 +1,10 @@
 {
   "meta": {
-    "last_updated": "2026-12-09T19:46:06Z",
-    "source_file": "alkalmazando_dohanygyartmany_kiskereskedelmi_eladasi_arak_20261209120002.xlsx",
-    "source_url": "https://sztfh.hu/downloads/dohany/arkozzetetel/alkalmazando_dohanygyartmany_kiskereskedelmi_eladasi_arak_20261209120002.xlsx",
+    "last_updated": "2026-12-11T22:42:27Z",
+    "source_file": "alkalmazando_dohanygyartmany_kiskereskedelmi_eladasi_arak_20261211120001.xlsx",
+    "source_url": "https://sztfh.hu/downloads/dohany/arkozzetetel/alkalmazando_dohanygyartmany_kiskereskedelmi_eladasi_arak_20261211120001.xlsx",
     "page_url": "https://sztfh.hu/tevekenysegek/dohanyugyi-felugyelet/arak-kozzetetele/",
-    "total_count": 4113
+    "total_count": 4115
   },
   "items": [
     {
@@ -30792,11 +30792,11 @@
       "name": "Jockey Red",
       "category": "Szivarka",
       "unit": "17 szál",
-      "price": 840,
-      "valid_from": "2026-07-16",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 890,
+      "valid_from": "2026-12-14",
+      "previous_price": 840,
+      "price_diff": 50,
+      "changed_at": "2026-12-11",
       "is_new": false
     },
     {
@@ -30804,11 +30804,11 @@
       "name": "Jockey Blue",
       "category": "Szivarka",
       "unit": "17 szál",
-      "price": 840,
-      "valid_from": "2026-07-16",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 890,
+      "valid_from": "2026-12-14",
+      "previous_price": 840,
+      "price_diff": 50,
+      "changed_at": "2026-12-11",
       "is_new": false
     },
     {
@@ -30816,11 +30816,11 @@
       "name": "Jockey Green",
       "category": "Szivarka",
       "unit": "17 szál",
-      "price": 840,
-      "valid_from": "2026-07-16",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 890,
+      "valid_from": "2026-12-14",
+      "previous_price": 840,
+      "price_diff": 50,
+      "changed_at": "2026-12-11",
       "is_new": false
     },
     {
@@ -48716,40 +48716,40 @@
       "is_new": false
     },
     {
-      "id": "7073bd5d1119fbf6",
-      "name": "GOAT Frosted #27,7",
+      "id": "8cbdfc1092a44507",
+      "name": "GOAT Mini Frosted #27,7",
       "category": "Egyéb nikotinos termékek (zárjegyes)",
       "unit": "9.4 g",
       "price": 1399,
       "valid_from": "2026-11-26",
       "previous_price": null,
       "price_diff": null,
-      "changed_at": null,
-      "is_new": false
+      "changed_at": "2026-12-11",
+      "is_new": true
     },
     {
-      "id": "bdf49e0117b52fd5",
-      "name": "GOAT Blueberry #15",
+      "id": "4ee160125b904bb1",
+      "name": "GOAT Mini Blueberry #15",
       "category": "Egyéb nikotinos termékek (zárjegyes)",
       "unit": "9.4 g",
       "price": 1399,
       "valid_from": "2026-11-26",
       "previous_price": null,
       "price_diff": null,
-      "changed_at": null,
-      "is_new": false
+      "changed_at": "2026-12-11",
+      "is_new": true
     },
     {
-      "id": "7341404462a91a16",
-      "name": "GOAT Wild Cherry #15",
+      "id": "f2dd8bac74821c96",
+      "name": "GOAT Mini Wild Cherry #15",
       "category": "Egyéb nikotinos termékek (zárjegyes)",
       "unit": "9.4 g",
       "price": 1399,
       "valid_from": "2026-11-26",
       "previous_price": null,
       "price_diff": null,
-      "changed_at": null,
-      "is_new": false
+      "changed_at": "2026-12-11",
+      "is_new": true
     },
     {
       "id": "bc2086f9cb3cd416",
@@ -49253,7 +49253,7 @@
       "previous_price": null,
       "price_diff": null,
       "changed_at": "2026-12-09",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3e7bdaac707a7924",
@@ -49340,6 +49340,18 @@
       "is_new": false
     },
     {
+      "id": "6383b256bee8e208",
+      "name": "KENT COMPACT SILVER ECS",
+      "category": "Cigaretta",
+      "unit": "20 szál",
+      "price": 2099,
+      "valid_from": "2026-12-14",
+      "previous_price": null,
+      "price_diff": null,
+      "changed_at": "2026-12-11",
+      "is_new": true
+    },
+    {
       "id": "e64797eee7403c10",
       "name": "Candlelight Club Reserva 10 SS",
       "category": "Szivar",
@@ -49362,6 +49374,18 @@
       "price_diff": null,
       "changed_at": "2026-12-05",
       "is_new": false
+    },
+    {
+      "id": "6bde46d280ab15ca",
+      "name": "PDR 1878 Special Roast Robusto",
+      "category": "Szivar",
+      "unit": "1 szál",
+      "price": 3600,
+      "valid_from": "2026-12-14",
+      "previous_price": null,
+      "price_diff": null,
+      "changed_at": "2026-12-11",
+      "is_new": true
     }
   ]
 }
