@@ -104,9 +104,12 @@ def test_desktop_core_flows_and_new_features(static_server_url: str) -> None:
         page.locator("#theme-toggle").click()
         assert page.locator("html").get_attribute("data-theme") == "light"
 
-        # Clear search + empty state reset + SVG icons only
+        # Clear search + '/' keyboard shortcut + SVG icons only
         page.locator("#search-clear").click()
         assert page.locator("#search-input").input_value() == ""
+        page.locator("body").click(position={"x": 10, "y": 10})
+        page.keyboard.press("/")
+        assert page.evaluate("document.activeElement && document.activeElement.id") == "search-input"
         assert page.locator("#theme-toggle svg.icon").count() == 1
         assert page.locator("#share-link-btn svg.icon").count() == 1
 

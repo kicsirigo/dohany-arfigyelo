@@ -1414,6 +1414,16 @@
     dom.retryBtn.addEventListener('click', () => {
       loadPrices();
     });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key !== '/' || event.ctrlKey || event.metaKey || event.altKey) return;
+      const tag = document.activeElement && document.activeElement.tagName;
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+      if (document.querySelector('dialog[open]')) return;
+      event.preventDefault();
+      dom.searchInput.focus();
+      dom.searchInput.select();
+    });
   }
 
   function initAgeGate() {

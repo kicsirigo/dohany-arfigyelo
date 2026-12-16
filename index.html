@@ -5,19 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta
     http-equiv="Content-Security-Policy"
-    content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'"
+    content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'"
   />
   <meta name="description" content="Magyar Dohánytermék Árfigyelő — Hivatalos SZTFH kiskereskedelmi dohánytermék eladási árak kereshető, szűrhető adatbázisa." />
   <title>Magyar Dohánytermék Árfigyelő — Hivatalos SZTFH Árak</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231E140F'/%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='%23D4AF37' stroke-width='4'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='22' fill='%23D4AF37'%3E18%2B%3C/text%3E%3C/svg%3E" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap&subset=latin-ext" />
+  <link rel="stylesheet" href="fonts/fonts.css" />
   <script src="theme-init.js"></script>
   <link rel="stylesheet" href="styles.css" />
   <script src="app.js" defer></script>
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Ugrás a tartalomra</a>
   <header id="site-header" class="site-header">
     <div class="container header-inner">
       <div class="brand">
@@ -243,7 +242,7 @@
           <h3>1. Adatkezelés és sütik (GDPR)</h3>
           <p>Ez a weboldal <strong>nem használ sütiket (cookie-kat)</strong>, nem alkalmaz látogatottságmérőt (pl. Google Analytics), hirdetéskövetést vagy felhasználói regisztrációt, és nem továbbít személyes adatokat saját szerverre.</p>
           <p>A kényelmi beállítások (világos/sötét téma, kedvenc termékek, legutóbbi keresések, 18+ megerősítés) kizárólag az Ön böngészőjének helyi tárhelyében (<code>localStorage</code>) tárolódnak, és a böngésző adatainak törlésével bármikor eltávolíthatók.</p>
-          <p>Az oldal megjelenítése során a böngésző technikai kérést (IP-címet) küld a statikus tárhelyszolgáltató (<strong>GitHub Pages</strong>) és a betűtípusokat kiszolgáló <strong>Google Fonts</strong> felé.</p>
+          <p>Az oldal megjelenítése során a böngésző kizárólag a statikus tárhelyszolgáltató (<strong>GitHub Pages</strong>) felé küld technikai kérést (IP-címet); a betűtípusok helyben tároltak, külső szerver felé nem történik adatátadás.</p>
         </section>
         <section class="legal-section">
           <h3>2. Jogi nyilatkozat (18+)</h3>
