@@ -3,26 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'"
+  />
   <meta name="description" content="Magyar Dohánytermék Árfigyelő — Hivatalos SZTFH kiskereskedelmi dohánytermék eladási árak kereshető, szűrhető adatbázisa." />
   <title>Magyar Dohánytermék Árfigyelő — Hivatalos SZTFH Árak</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231E140F'/%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='%23D4AF37' stroke-width='4'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='22' fill='%23D4AF37'%3E18%2B%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap&subset=latin-ext" />
-  <script>
-    (function () {
-      try {
-        var savedTheme = localStorage.getItem('dohany_theme');
-        if (savedTheme === 'light' || savedTheme === 'dark') {
-          document.documentElement.dataset.theme = savedTheme;
-        } else {
-          document.documentElement.dataset.theme = 'dark';
-        }
-      } catch (_) {
-        document.documentElement.dataset.theme = 'dark';
-      }
-    })();
-  </script>
+  <script src="theme-init.js"></script>
   <link rel="stylesheet" href="styles.css" />
   <script src="app.js" defer></script>
 </head>

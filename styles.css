@@ -161,9 +161,7 @@ select {
 }
 
 .site-title,
-.product-category,
 .products-table th,
-.chip,
 .btn-primary,
 .btn-secondary {
   text-transform: uppercase;
@@ -1630,6 +1628,83 @@ mark,
   align-items: center;
   justify-content: center;
   text-decoration: none;
+}
+
+/* Interactive chart readout, modal meta pills & subtle micro-interactions */
+.history-modal-subtitle {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.modal-meta-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.12rem 0.5rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.history-chart-readout {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.35rem 0.75rem;
+  margin-bottom: 0.45rem;
+  padding: 0.35rem 0.6rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.history-chart-readout strong {
+  color: var(--accent);
+}
+
+.history-point {
+  cursor: pointer;
+}
+
+.history-point-dot {
+  transition: r 120ms ease, stroke-width 120ms ease;
+}
+
+.history-point:hover .history-point-dot,
+.history-point:focus-visible .history-point-dot,
+.history-point.is-selected .history-point-dot {
+  r: 5.5;
+  stroke: var(--text-primary);
+  stroke-width: 2;
+}
+
+.history-point:focus-visible {
+  outline: none;
+}
+
+.product-card {
+  transition: transform 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.product-card:hover {
+  transform: translateY(-2px);
+}
+
+.chip:active,
+.quick-chip:active,
+.toggle-pill:active,
+.share-btn:active,
+.history-btn:active,
+.fav-btn:active,
+.btn-primary:active,
+.btn-secondary:active {
+  transform: scale(0.98);
 }
 
 .chip-more {

@@ -61,6 +61,11 @@ def test_desktop_core_flows_and_new_features(static_server_url: str) -> None:
         wrap_box = page.locator(".history-chart-wrap").bounding_box()
         svg_box = page.locator(".history-chart-svg").bounding_box()
         assert wrap_box and svg_box and wrap_box["height"] >= svg_box["height"], f"Chart clipped: wrap={wrap_box}, svg={svg_box}"
+        # Interactive SVG chart point selection updates readout
+        first_pt = page.locator(".history-point").first
+        first_date = first_pt.get_attribute("data-date")
+        first_pt.click()
+        assert first_date and first_date in page.locator("#history-chart-readout").inner_text()
         page.keyboard.press("Escape")
         assert page.locator("dialog#history-modal[open]").count() == 0
 

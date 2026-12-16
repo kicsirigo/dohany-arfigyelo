@@ -778,3 +778,25 @@ def test_history_merges_old_variant_points_into_winner() -> None:
         ["2024-03-21", 2230],
         ["2026-10-29", 2880],
     ]
+
+
+def test_urllib_session_rejects_non_http_schemes() -> None:
+    session = up._UrllibSession()
+    with pytest.raises(ValueError, match="Unsupported URL scheme"):
+        session.get("file:///etc/passwd")
+    with pytest.raises(ValueError, match="Unsupported URL scheme"):
+        session.get("ftp://example.com/prices.xlsx")
+
+
+def test_urllib_session_enforces_download_size_limit(monkeypatch: pytest.MonkeyPatch) -> None:
+    class _BigResp:
+        status = 200
+        def __enter__(self): return self
+        def __exit__(self, *args): pass
+        def read(self, n: int = -1) -> bytes:
+            return b"x" * (up.MAX_DOWNLOAD_BYTES + 1)
+
+    monkeypatch.setattr(up, "urlopen", lambda req, timeout=30: _BigResp())
+    session = up._UrllibSession()
+    with pytest.raises(ValueError, match="exceeded"):
+        session.get("https://sztfh.hu/huge.xlsx")

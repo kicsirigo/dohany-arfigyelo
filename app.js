@@ -809,10 +809,25 @@
     for (let i = 0; i < points.length; i++) {
       const cx = xOf(times[i]).toFixed(1);
       const cy = yOf(prices[i]).toFixed(1);
-      circlesHtml += `<circle cx="${cx}" cy="${cy}" r="3.5" fill="var(--accent)" stroke="var(--bg-card)" stroke-width="1.5"><title>${escapeHtml(points[i][0])}: ${escapeHtml(formatPrice(prices[i]))}</title></circle>`;
+      const isLast = i === points.length - 1;
+      const delta = i > 0 ? prices[i] - prices[i - 1] : 0;
+      const deltaStr = i === 0 ? 'Kezdőár' : (delta > 0 ? `+${huNumber.format(delta)} Ft` : delta < 0 ? `${huNumber.format(delta)} Ft` : '0 Ft');
+      circlesHtml += `
+        <g class="history-point${isLast ? ' is-selected' : ''}" data-point-idx="${i}" data-date="${escapeHtml(points[i][0])}" data-price="${escapeHtml(formatPrice(prices[i]))}" data-delta="${escapeHtml(deltaStr)}" tabindex="0" role="button" aria-label="${escapeHtml(points[i][0])}: ${escapeHtml(formatPrice(prices[i]))}">
+          <circle cx="${cx}" cy="${cy}" r="11" fill="transparent" />
+          <circle class="history-point-dot" cx="${cx}" cy="${cy}" r="3.5" fill="var(--accent)" stroke="var(--bg-card)" stroke-width="1.5" />
+        </g>`;
     }
 
+    const lastIdx = points.length - 1;
+    const lastDelta = lastIdx > 0 ? prices[lastIdx] - prices[lastIdx - 1] : 0;
+    const lastDeltaStr = lastIdx === 0 ? 'Kezdőár' : (lastDelta > 0 ? `+${huNumber.format(lastDelta)} Ft` : lastDelta < 0 ? `${huNumber.format(lastDelta)} Ft` : '0 Ft');
+
     return `
+      <div id="history-chart-readout" class="history-chart-readout" aria-live="polite">
+        <span class="readout-date">Dátum: <strong>${escapeHtml(points[lastIdx][0])}</strong></span>
+        <span class="readout-price">Ár: <strong>${escapeHtml(formatPrice(points[lastIdx][1]))}</strong> (${escapeHtml(lastDeltaStr)})</span>
+      </div>
       <svg class="history-chart-svg" viewBox="0 0 ${width} ${height}" role="img" aria-label="Árelőzmény grafikon">
         <defs>
           <linearGradient id="historyAreaGrad" x1="0" y1="0" x2="0" y2="1">
@@ -829,16 +844,34 @@
     `;
   }
 
+  function selectHistoryPoint(pointEl) {
+    if (!pointEl || !dom.historyChartWrap) return;
+    const readout = dom.historyChartWrap.querySelector('#history-chart-readout');
+    if (!readout) return;
+    for (const el of dom.historyChartWrap.querySelectorAll('.history-point.is-selected')) {
+      el.classList.remove('is-selected');
+    }
+    pointEl.classList.add('is-selected');
+    readout.innerHTML = `
+      <span class="readout-date">Dátum: <strong>${escapeHtml(pointEl.dataset.date || '')}</strong></span>
+      <span class="readout-price">Ár: <strong>${escapeHtml(pointEl.dataset.price || '')}</strong> (${escapeHtml(pointEl.dataset.delta || '')})</span>
+    `;
+  }
+
   async function openHistoryModal(itemId) {
     if (!dom.historyModal) return;
     const item = state.itemById.get(itemId);
     if (!item) return;
 
     state.activeHistoryId = itemId;
-    const unitPart = item.unit ? ` • ${item.unit}` : '';
     const unitPricePart = formatUnitPrice(item.price, item.unit);
     dom.historyModalTitle.textContent = item.name;
-    dom.historyModalSubtitle.textContent = `${item.category}${unitPart}${unitPricePart ? ` • ${unitPricePart}` : ''}`;
+    const metaPills = [
+      `<span class="modal-meta-pill">${escapeHtml(getCategoryDisplayLabel(item.category))}</span>`,
+      item.unit ? `<span class="modal-meta-pill">${escapeHtml(item.unit)}</span>` : '',
+      unitPricePart ? `<span class="modal-meta-pill">${escapeHtml(unitPricePart)}</span>` : '',
+    ].filter(Boolean);
+    dom.historyModalSubtitle.innerHTML = metaPills.join('');
     dom.historyStats.innerHTML = '';
     dom.historyChartWrap.innerHTML = '<p class="history-chart-note">Árelőzmények betöltése...</p>';
     dom.historyTableBody.textContent = '';
@@ -1224,9 +1257,22 @@
 
     if (dom.historyModal) {
       dom.historyModal.addEventListener('click', (event) => {
+        const pt = event.target.closest('.history-point');
+        if (pt) {
+          selectHistoryPoint(pt);
+          return;
+        }
         if (event.target === dom.historyModal || event.target.closest('#history-modal-close')) {
           closeHistoryModal();
         }
+      });
+      dom.historyModal.addEventListener('mouseover', (event) => {
+        const pt = event.target.closest('.history-point');
+        if (pt) selectHistoryPoint(pt);
+      });
+      dom.historyModal.addEventListener('focusin', (event) => {
+        const pt = event.target.closest('.history-point');
+        if (pt) selectHistoryPoint(pt);
       });
       dom.historyModal.addEventListener('close', () => {
         state.activeHistoryId = null;

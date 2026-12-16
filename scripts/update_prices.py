@@ -32,6 +32,7 @@ DEFAULT_USER_AGENT = (
 DEFAULT_OUTPUT_PATH = Path("data/prices.json")
 DEFAULT_HISTORY_OUTPUT_PATH = Path("data/price_history.json")
 DEFAULT_TIMEOUT = 30
+MAX_DOWNLOAD_BYTES = 25 * 1024 * 1024
 
 _ISO_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 _TIMESTAMP_RE = re.compile(r"(20\d{6,12})")
@@ -67,9 +68,15 @@ class _HttpResponse:
 
 class _UrllibSession:
     def get(self, url: str, headers: dict[str, str] | None = None, timeout: float = DEFAULT_TIMEOUT) -> _HttpResponse:
+        scheme = urlparse(url).scheme.lower()
+        if scheme not in {"http", "https"}:
+            raise ValueError(f"Unsupported URL scheme: {scheme!r}")
         req = Request(url, headers=headers or {})
         with urlopen(req, timeout=timeout) as resp:
-            return _HttpResponse(getattr(resp, "status", 200), resp.read(), url=url)
+            data = resp.read(MAX_DOWNLOAD_BYTES + 1)
+            if len(data) > MAX_DOWNLOAD_BYTES:
+                raise ValueError(f"Response from {url} exceeded {MAX_DOWNLOAD_BYTES} bytes")
+            return _HttpResponse(getattr(resp, "status", 200), data, url=url)
 
     def close(self) -> None:
         pass
