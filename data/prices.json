@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-11T22:42:27Z",
-    "source_file": "alkalmazando_dohanygyartmany_kiskereskedelmi_eladasi_arak_20261211120001.xlsx",
-    "source_url": "https://sztfh.hu/downloads/dohany/arkozzetetel/alkalmazando_dohanygyartmany_kiskereskedelmi_eladasi_arak_20261211120001.xlsx",
+    "last_updated": "2026-12-16T16:31:45Z",
+    "source_file": "alkalmazando_dohanygyartmany_kiskereskedelmi_eladasi_arak_20261216120001.xlsx",
+    "source_url": "https://sztfh.hu/downloads/dohany/arkozzetetel/alkalmazando_dohanygyartmany_kiskereskedelmi_eladasi_arak_20261216120001.xlsx",
     "page_url": "https://sztfh.hu/tevekenysegek/dohanyugyi-felugyelet/arak-kozzetetele/",
     "total_count": 4115
   },
@@ -19248,11 +19248,11 @@
       "name": "A.Fuente Hemingway Work Of Art",
       "category": "Szivar",
       "unit": "1 szál",
-      "price": 6500,
-      "valid_from": "2026-02-23",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 6800,
+      "valid_from": "2026-12-17",
+      "previous_price": 6500,
+      "price_diff": 300,
+      "changed_at": "2026-12-16",
       "is_new": false
     },
     {
@@ -19836,11 +19836,11 @@
       "name": "Arturo Fuente Hemingway Best Seller",
       "category": "Szivar",
       "unit": "1 szál",
-      "price": 4900,
-      "valid_from": "2026-04-02",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 5200,
+      "valid_from": "2026-12-17",
+      "previous_price": 4900,
+      "price_diff": 300,
+      "changed_at": "2026-12-16",
       "is_new": false
     },
     {
@@ -21084,11 +21084,11 @@
       "name": "CORSET PINK CIG20 ECS",
       "category": "Cigaretta",
       "unit": "20 szál",
-      "price": 2350,
-      "valid_from": "2026-11-30",
-      "previous_price": 2150,
-      "price_diff": 200,
-      "changed_at": "2026-11-27",
+      "price": 2300,
+      "valid_from": "2026-12-17",
+      "previous_price": 2350,
+      "price_diff": -50,
+      "changed_at": "2026-12-16",
       "is_new": false
     },
     {
@@ -21096,11 +21096,11 @@
       "name": "CORSET MAUVE CIG20 ECS",
       "category": "Cigaretta",
       "unit": "20 szál",
-      "price": 2350,
-      "valid_from": "2026-11-30",
-      "previous_price": 2150,
-      "price_diff": 200,
-      "changed_at": "2026-11-27",
+      "price": 2300,
+      "valid_from": "2026-12-17",
+      "previous_price": 2350,
+      "price_diff": -50,
+      "changed_at": "2026-12-16",
       "is_new": false
     },
     {
@@ -21552,11 +21552,11 @@
       "name": "Arturo Fuente Cubanitos BOX",
       "category": "Szivar",
       "unit": "10 szál",
-      "price": 14500,
-      "valid_from": "2022-10-13",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 15000,
+      "valid_from": "2026-12-17",
+      "previous_price": 14500,
+      "price_diff": 500,
+      "changed_at": "2026-12-16",
       "is_new": false
     },
     {
@@ -28308,11 +28308,11 @@
       "name": "Joya De Nic. Silver Toro",
       "category": "Szivar",
       "unit": "1 szál",
-      "price": 3500,
-      "valid_from": "2026-02-23",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 3800,
+      "valid_from": "2026-12-17",
+      "previous_price": 3500,
+      "price_diff": 300,
+      "changed_at": "2026-12-16",
       "is_new": false
     },
     {
@@ -28344,11 +28344,11 @@
       "name": "Joya De Nic. Red Short Churchill",
       "category": "Szivar",
       "unit": "1 szál",
-      "price": 2600,
-      "valid_from": "2024-04-29",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 2800,
+      "valid_from": "2026-12-17",
+      "previous_price": 2600,
+      "price_diff": 200,
+      "changed_at": "2026-12-16",
       "is_new": false
     },
     {
@@ -28380,11 +28380,11 @@
       "name": "Joya De Nic. Clasico Medio Siglo Robusto",
       "category": "Szivar",
       "unit": "1 szál",
-      "price": 2800,
-      "valid_from": "2023-08-17",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 3200,
+      "valid_from": "2026-12-17",
+      "previous_price": 2800,
+      "price_diff": 400,
+      "changed_at": "2026-12-16",
       "is_new": false
     },
     {
@@ -46872,11 +46872,11 @@
       "name": "The King Compact Strato",
       "category": "Cigaretta",
       "unit": "20 szál",
-      "price": 2130,
-      "valid_from": "2026-12-03",
-      "previous_price": 2030,
-      "price_diff": 100,
-      "changed_at": "2026-12-03",
+      "price": 2099,
+      "valid_from": "2026-12-17",
+      "previous_price": 2130,
+      "price_diff": -31,
+      "changed_at": "2026-12-16",
       "is_new": false
     },
     {
@@ -46884,11 +46884,11 @@
       "name": "The King Compact Nimbo",
       "category": "Cigaretta",
       "unit": "20 szál",
-      "price": 2130,
-      "valid_from": "2026-12-03",
-      "previous_price": 2030,
-      "price_diff": 100,
-      "changed_at": "2026-12-03",
+      "price": 2099,
+      "valid_from": "2026-12-17",
+      "previous_price": 2130,
+      "price_diff": -31,
+      "changed_at": "2026-12-16",
       "is_new": false
     },
     {
@@ -47340,11 +47340,11 @@
       "name": "Matrix Compact Yellowline",
       "category": "Cigaretta",
       "unit": "20 szál",
-      "price": 2000,
-      "valid_from": "2026-05-07",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 2099,
+      "valid_from": "2026-12-17",
+      "previous_price": 2000,
+      "price_diff": 99,
+      "changed_at": "2026-12-16",
       "is_new": false
     },
     {
@@ -47352,11 +47352,11 @@
       "name": "Matrix Compact Blueline",
       "category": "Cigaretta",
       "unit": "20 szál",
-      "price": 2000,
-      "valid_from": "2026-05-07",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": null,
+      "price": 2099,
+      "valid_from": "2026-12-17",
+      "previous_price": 2000,
+      "price_diff": 99,
+      "changed_at": "2026-12-16",
       "is_new": false
     },
     {
@@ -48725,7 +48725,7 @@
       "previous_price": null,
       "price_diff": null,
       "changed_at": "2026-12-11",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "4ee160125b904bb1",
@@ -48737,7 +48737,7 @@
       "previous_price": null,
       "price_diff": null,
       "changed_at": "2026-12-11",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "f2dd8bac74821c96",
@@ -48749,7 +48749,7 @@
       "previous_price": null,
       "price_diff": null,
       "changed_at": "2026-12-11",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "bc2086f9cb3cd416",
@@ -49308,11 +49308,11 @@
       "name": "Nub Mexico 460",
       "category": "Szivar",
       "unit": "1 szál",
-      "price": 4000,
-      "valid_from": "2026-11-30",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": "2026-11-27",
+      "price": 3700,
+      "valid_from": "2026-12-17",
+      "previous_price": 4000,
+      "price_diff": -300,
+      "changed_at": "2026-12-16",
       "is_new": false
     },
     {
@@ -49320,11 +49320,11 @@
       "name": "Oliva V Mel. Limitada 2026 Perfecto Round",
       "category": "Szivar",
       "unit": "1 szál",
-      "price": 7500,
-      "valid_from": "2026-11-30",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": "2026-11-27",
+      "price": 7800,
+      "valid_from": "2026-12-17",
+      "previous_price": 7500,
+      "price_diff": 300,
+      "changed_at": "2026-12-16",
       "is_new": false
     },
     {
@@ -49332,11 +49332,11 @@
       "name": "Oliva Year Of The Goat",
       "category": "Szivar",
       "unit": "1 szál",
-      "price": 8100,
-      "valid_from": "2026-11-30",
-      "previous_price": null,
-      "price_diff": null,
-      "changed_at": "2026-11-27",
+      "price": 9000,
+      "valid_from": "2026-12-17",
+      "previous_price": 8100,
+      "price_diff": 900,
+      "changed_at": "2026-12-16",
       "is_new": false
     },
     {
@@ -49349,7 +49349,7 @@
       "previous_price": null,
       "price_diff": null,
       "changed_at": "2026-12-11",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "e64797eee7403c10",
@@ -49385,7 +49385,7 @@
       "previous_price": null,
       "price_diff": null,
       "changed_at": "2026-12-11",
-      "is_new": true
+      "is_new": false
     }
   ]
 }
