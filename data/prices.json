@@ -1,10 +1,10 @@
 {
   "meta": {
-    "last_updated": "2026-12-16T16:31:45Z",
-    "source_file": "alkalmazando_dohanygyartmany_kiskereskedelmi_eladasi_arak_20261216120001.xlsx",
-    "source_url": "https://sztfh.hu/downloads/dohany/arkozzetetel/alkalmazando_dohanygyartmany_kiskereskedelmi_eladasi_arak_20261216120001.xlsx",
+    "last_updated": "2026-12-18T11:49:15Z",
+    "source_file": "alkalmazando_dohanygyartmany_kiskereskedelmi_eladasi_arak_20261218120002.xlsx",
+    "source_url": "https://sztfh.hu/downloads/dohany/arkozzetetel/alkalmazando_dohanygyartmany_kiskereskedelmi_eladasi_arak_20261218120002.xlsx",
     "page_url": "https://sztfh.hu/tevekenysegek/dohanyugyi-felugyelet/arak-kozzetetele/",
-    "total_count": 4115
+    "total_count": 4124
   },
   "items": [
     {
@@ -49256,6 +49256,18 @@
       "is_new": false
     },
     {
+      "id": "a2c7bedacd3f7e2c",
+      "name": "AJ Fernandez Year Of The Goat",
+      "category": "Szivar",
+      "unit": "1 szál",
+      "price": 9000,
+      "valid_from": "2026-12-21",
+      "previous_price": null,
+      "price_diff": null,
+      "changed_at": "2026-12-18",
+      "is_new": true
+    },
+    {
       "id": "3e7bdaac707a7924",
       "name": "Mark 1 filteres szivarka",
       "category": "Szivarka",
@@ -49386,6 +49398,102 @@
       "price_diff": null,
       "changed_at": "2026-12-11",
       "is_new": false
+    },
+    {
+      "id": "8bf3d8afe37b7f16",
+      "name": "MONTEGO MNTG PRESTIGO ROBUSTO SZIVAR",
+      "category": "Szivar",
+      "unit": "1 szál",
+      "price": 2600,
+      "valid_from": "2026-12-21",
+      "previous_price": null,
+      "price_diff": null,
+      "changed_at": "2026-12-18",
+      "is_new": true
+    },
+    {
+      "id": "02f89b223bbb708b",
+      "name": "MONTEGO MNTG ORO ROBUSTO SZIVAR",
+      "category": "Szivar",
+      "unit": "1 szál",
+      "price": 2600,
+      "valid_from": "2026-12-21",
+      "previous_price": null,
+      "price_diff": null,
+      "changed_at": "2026-12-18",
+      "is_new": true
+    },
+    {
+      "id": "ca8585caaa841e23",
+      "name": "ADRIEN MAGNUS ORIGINAL LIGHT TORO SZIVAR",
+      "category": "Szivar",
+      "unit": "1 szál",
+      "price": 5200,
+      "valid_from": "2026-12-21",
+      "previous_price": null,
+      "price_diff": null,
+      "changed_at": "2026-12-18",
+      "is_new": true
+    },
+    {
+      "id": "29e2aff739c6b3c9",
+      "name": "ADRIEN MAGNUS ORIGINAL MEDIUM ROBUSTO SZIVAR",
+      "category": "Szivar",
+      "unit": "1 szál",
+      "price": 5000,
+      "valid_from": "2026-12-21",
+      "previous_price": null,
+      "price_diff": null,
+      "changed_at": "2026-12-18",
+      "is_new": true
+    },
+    {
+      "id": "dbe6ea7f73ccc030",
+      "name": "ADRIEN MAGNUS MILLENIUM GRAN TORO SZIVAR",
+      "category": "Szivar",
+      "unit": "1 szál",
+      "price": 8000,
+      "valid_from": "2026-12-21",
+      "previous_price": null,
+      "price_diff": null,
+      "changed_at": "2026-12-18",
+      "is_new": true
+    },
+    {
+      "id": "c6fa1fdc085965c8",
+      "name": "ADRIEN MAGNUS BLACK-BLACK TORO SZIVAR",
+      "category": "Szivar",
+      "unit": "1 szál",
+      "price": 12000,
+      "valid_from": "2026-12-21",
+      "previous_price": null,
+      "price_diff": null,
+      "changed_at": "2026-12-18",
+      "is_new": true
+    },
+    {
+      "id": "3785306c83336fc9",
+      "name": "ADRIEN MAGNUS CONNOISSEUR TORO SZIVAR SEMPLER 7DB",
+      "category": "Szivar",
+      "unit": "7 szál",
+      "price": 58000,
+      "valid_from": "2026-12-21",
+      "previous_price": null,
+      "price_diff": null,
+      "changed_at": "2026-12-18",
+      "is_new": true
+    },
+    {
+      "id": "65d8b9a43ad97eed",
+      "name": "ADRIEN MAGNUS IMPERIALS WIDE CHURCHILLS SZIVAR",
+      "category": "Szivar",
+      "unit": "1 szál",
+      "price": 9500,
+      "valid_from": "2026-12-21",
+      "previous_price": null,
+      "price_diff": null,
+      "changed_at": "2026-12-18",
+      "is_new": true
     }
   ]
 }
