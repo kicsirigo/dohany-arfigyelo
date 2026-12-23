@@ -1,10 +1,10 @@
 {
   "meta": {
-    "last_updated": "2026-12-18T11:49:15Z",
-    "source_file": "alkalmazando_dohanygyartmany_kiskereskedelmi_eladasi_arak_20261218120002.xlsx",
-    "source_url": "https://sztfh.hu/downloads/dohany/arkozzetetel/alkalmazando_dohanygyartmany_kiskereskedelmi_eladasi_arak_20261218120002.xlsx",
+    "last_updated": "2026-12-23T12:55:27Z",
+    "source_file": "alkalmazando_dohanygyartmany_kiskereskedelmi_eladasi_arak_20261223120002.xlsx",
+    "source_url": "https://sztfh.hu/downloads/dohany/arkozzetetel/alkalmazando_dohanygyartmany_kiskereskedelmi_eladasi_arak_20261223120002.xlsx",
     "page_url": "https://sztfh.hu/tevekenysegek/dohanyugyi-felugyelet/arak-kozzetetele/",
-    "total_count": 4124
+    "total_count": 4130
   },
   "items": [
     {
@@ -49112,6 +49112,78 @@
       "is_new": false
     },
     {
+      "id": "e0e7bac67a26da4a",
+      "name": "K#RWA COLLECTION DOUBLE APPLE MINI",
+      "category": "Egyéb nikotinos termékek (zárjegyes)",
+      "unit": "10 g",
+      "price": 1299,
+      "valid_from": "2026-12-28",
+      "previous_price": null,
+      "price_diff": null,
+      "changed_at": "2026-12-23",
+      "is_new": true
+    },
+    {
+      "id": "a884d37710f62d2e",
+      "name": "K#RWA COLLECTION FIZZY CHERRY MINI",
+      "category": "Egyéb nikotinos termékek (zárjegyes)",
+      "unit": "10 g",
+      "price": 1299,
+      "valid_from": "2026-12-28",
+      "previous_price": null,
+      "price_diff": null,
+      "changed_at": "2026-12-23",
+      "is_new": true
+    },
+    {
+      "id": "141d83ec1cc11699",
+      "name": "K#RWA COLLECTION STRONG MINT MINI",
+      "category": "Egyéb nikotinos termékek (zárjegyes)",
+      "unit": "10 g",
+      "price": 1299,
+      "valid_from": "2026-12-28",
+      "previous_price": null,
+      "price_diff": null,
+      "changed_at": "2026-12-23",
+      "is_new": true
+    },
+    {
+      "id": "4a258eb6a8bdbd73",
+      "name": "K#RWA COLD MINT MINI",
+      "category": "Egyéb nikotinos termékek (zárjegyes)",
+      "unit": "10 g",
+      "price": 1299,
+      "valid_from": "2026-12-28",
+      "previous_price": null,
+      "price_diff": null,
+      "changed_at": "2026-12-23",
+      "is_new": true
+    },
+    {
+      "id": "f58721a6ba1b9af5",
+      "name": "K#RWA COLA ICE MINI",
+      "category": "Egyéb nikotinos termékek (zárjegyes)",
+      "unit": "10 g",
+      "price": 1299,
+      "valid_from": "2026-12-28",
+      "previous_price": null,
+      "price_diff": null,
+      "changed_at": "2026-12-23",
+      "is_new": true
+    },
+    {
+      "id": "e7e59f62186e1f20",
+      "name": "K#RWA BLUE RASPBERRY MINI",
+      "category": "Egyéb nikotinos termékek (zárjegyes)",
+      "unit": "10 g",
+      "price": 1299,
+      "valid_from": "2026-12-28",
+      "previous_price": null,
+      "price_diff": null,
+      "changed_at": "2026-12-23",
+      "is_new": true
+    },
+    {
       "id": "c9e7b8eb109f1a0e",
       "name": "SYX Icy Cola Mini 27,65 mg/g",
       "category": "Egyéb nikotinos termékek (zárjegyes)",
@@ -49265,7 +49337,7 @@
       "previous_price": null,
       "price_diff": null,
       "changed_at": "2026-12-18",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3e7bdaac707a7924",
@@ -49409,7 +49481,7 @@
       "previous_price": null,
       "price_diff": null,
       "changed_at": "2026-12-18",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "02f89b223bbb708b",
@@ -49421,7 +49493,7 @@
       "previous_price": null,
       "price_diff": null,
       "changed_at": "2026-12-18",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "ca8585caaa841e23",
@@ -49433,7 +49505,7 @@
       "previous_price": null,
       "price_diff": null,
       "changed_at": "2026-12-18",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "29e2aff739c6b3c9",
@@ -49445,7 +49517,7 @@
       "previous_price": null,
       "price_diff": null,
       "changed_at": "2026-12-18",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "dbe6ea7f73ccc030",
@@ -49457,7 +49529,7 @@
       "previous_price": null,
       "price_diff": null,
       "changed_at": "2026-12-18",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "c6fa1fdc085965c8",
@@ -49469,7 +49541,7 @@
       "previous_price": null,
       "price_diff": null,
       "changed_at": "2026-12-18",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3785306c83336fc9",
@@ -49481,7 +49553,7 @@
       "previous_price": null,
       "price_diff": null,
       "changed_at": "2026-12-18",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "65d8b9a43ad97eed",
@@ -49493,7 +49565,7 @@
       "previous_price": null,
       "price_diff": null,
       "changed_at": "2026-12-18",
-      "is_new": true
+      "is_new": false
     }
   ]
 }
